@@ -4,9 +4,22 @@ Lucas Shao 的 Claude Code Skills 集合，包含个人公众号长文写作风�
 
 ## 项目简介
 
-这是一个为 [Claude Code](https://claude.ai/code) 设计的技能集合，旨在帮助用户以特定风格进行内容创作。目前主要包含 **lucas-writer** —— 一个模拟「卢卡斯少」公众号写作风格的 AI 写作助手。
+这是一个为 [Claude Code](https://claude.ai/code) 设计的技能集合，旨在帮助用户以特定风格进行内容创作。目前主要包含 **lucas-writer**（公众号长文写作）和 **hv-analysis**（横纵分析法深度研究）两大核心技能。
 
 ## Skills
+
+### hv-analysis
+
+横纵分析法（Horizontal-Vertical Analysis）深度研究 Skill。由卢卡斯少提出，融合了索绪尔的历时-共时分析、社会科学的纵向-横截面研究设计、商学院案例研究法与竞争战略分析的核心思想。
+
+**触发场景：**
+- 横纵分析、深度研究、竞品分析、调研一下
+- 帮我分析、做个研究、帮我看看这个东西怎么样
+- 丢过来一个产品名、公司名、技术名词说"帮我研究一下"
+
+**不适用场景：**
+- 简单的名词解释（"XX是什么"）
+- 公众号写作（用 lucas-writer）
 
 ### lucas-writer
 
@@ -70,15 +83,25 @@ lucas-skills/
 │   └── references/            # 参考资料
 │       ├── content_methodology.md   # 内容方法论
 │       └── style_examples.md        # 风格示例库
+├── hv-analysis/               # 横纵分析法深度研究 skill
+│   ├── SKILL.md               # 主 skill 文档
+│   ├── references/            # 参考资料
+│   │   └── schema.json        # 分析框架 schema
+│   └── scripts/               # 工具脚本
+│       └── md_to_pdf.py       # Markdown 转 PDF
 ├── LICENSE                    # MIT 许可证
 └── README.md                  # 本文件
 ```
 
 ## 参考资料
 
+**lucas-writer**
 - [SKILL.md](lucas-writer/SKILL.md) - 完整的写作指南和四层自检体系
 - [内容方法论](lucas-writer/references/content_methodology.md) - 选题方法、爆款案例、创意工作法
 - [风格示例库](lucas-writer/references/style_examples.md) - 开头范例、转场技巧、幽默写法、AI初稿对比
+
+**hv-analysis**
+- [SKILL.md](hv-analysis/SKILL.md) - 横纵分析法完整研究框架、五步执行流程与质检清单
 
 ## 关于作者
 
